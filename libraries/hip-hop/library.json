@@ -1,0 +1,10 @@
+{
+  "name": "Hip Hop by Machai",
+  "author": "Machai",
+  "description": "808s, dusty keys, trap bells and hard leads.",
+  "plugins": [
+    "machai"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}

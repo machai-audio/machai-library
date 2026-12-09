@@ -1,0 +1,10 @@
+{
+  "name": "Synthwave by Machai",
+  "author": "Machai",
+  "description": "Retro brass, arps, gated pads and driving basses.",
+  "plugins": [
+    "machai"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 6
+}

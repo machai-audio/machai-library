@@ -1,0 +1,10 @@
+{
+  "name": "Lo-fi by Machai",
+  "author": "Machai",
+  "description": "Wobbly keys, tape pads and soft basses.",
+  "plugins": [
+    "machai"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 6
+}

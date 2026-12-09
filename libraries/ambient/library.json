@@ -1,0 +1,10 @@
+{
+  "name": "Ambient by Machai",
+  "author": "Machai",
+  "description": "Slow-moving textures, glass bells and evolving drones.",
+  "plugins": [
+    "machai"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 6
+}

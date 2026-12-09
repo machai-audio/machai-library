@@ -1,0 +1,10 @@
+{
+  "name": "House by Machai",
+  "author": "Machai",
+  "description": "Organ basses, M1-style piano stabs, deep chords and plucks.",
+  "plugins": [
+    "machai"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}
