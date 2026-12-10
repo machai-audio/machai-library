@@ -1,0 +1,10 @@
+{
+  "name": "Rhythmic Phasers by Machai",
+  "author": "Machai",
+  "description": "Phasers locked to the tempo: pulses, chops and risers.",
+  "plugins": [
+    "phaser"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}

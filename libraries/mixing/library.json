@@ -1,0 +1,10 @@
+{
+  "name": "Mixing by Machai",
+  "author": "Machai",
+  "description": "Starting points for vocals, drums, bass and instruments.",
+  "plugins": [
+    "eq"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}

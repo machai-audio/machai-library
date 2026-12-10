@@ -1,13 +1,14 @@
 # Machai library
 
-Free sound libraries for Machai plugins. They're listed on
+Free sound libraries for Machai and the effects: Phaser, Sidechain and EQ by Machai. They're listed on
 [machai.samuel-roach.com/library](https://machai.samuel-roach.com/library).
 
 ## Installing a library
 
 You need the plugin installed first.
 
-1. Download the library. It's a single `.machai-library` file; you don't need to unzip it.
+1. Download the library. It's a single file named for its plugin (`.machai-library`,
+   `.phaser-library`, `.sidechain-library` or `.eq-library`); you don't need to unzip it.
 2. Open the plugin and click the sound name at the top to open the sound browser.
 3. Choose **Install Library…** and pick the file, or drag the file onto the plugin window.
 4. The library appears as its own folder in the browser, next to your sounds.
@@ -17,7 +18,8 @@ You need the plugin installed first.
 Open a pull request that adds a folder `libraries/<id>/`, where the id is the library's name
 in lower case with dashes, holding:
 
-- `<id>.machai-library`: the library file, exported from the plugin's sound browser.
+- `<id>.<plugin>-library`: the library file, exported from the plugin's sound browser
+  (`<id>.phaser-library` for Phaser, say).
 - `library.json`: what the website shows.
 
 ```json
@@ -31,12 +33,11 @@ in lower case with dashes, holding:
 }
 ```
 
-`plugins` lists the plugin ids the sounds are for, and `minVersion` is the oldest plugin
+`plugins` lists the plugin the sounds are for (`machai`, `phaser`, `sidechain` or `eq`), and `minVersion` is the oldest plugin
 version they work with.
 
 A check runs on every pull request. Once it's merged, the library appears on the website.
 
-> Libraries arrive with Machai's sound browser. Until then there's nothing to list here yet.
 
 ## Licence
 

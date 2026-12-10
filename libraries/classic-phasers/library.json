@@ -1,0 +1,10 @@
+{
+  "name": "Classic Phasers by Machai",
+  "author": "Machai",
+  "description": "Slow sweeps, jet swirls and vintage four-stage tones.",
+  "plugins": [
+    "phaser"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}

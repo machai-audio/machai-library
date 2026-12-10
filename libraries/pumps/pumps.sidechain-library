@@ -1,0 +1,184 @@
+{
+  "format": 1,
+  "plugin": "sidechain",
+  "name": "Pumps by Machai",
+  "author": "Machai",
+  "sounds": [
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "House Pump",
+      "author": "Machai",
+      "params": {
+        "attack": 0.002,
+        "curve": 0.4,
+        "depth": 18.0,
+        "hold": 0.01,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.18,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Pump",
+        "Tempo"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Big Room Pump",
+      "author": "Machai",
+      "params": {
+        "attack": 0.001,
+        "curve": 0.2,
+        "depth": 36.0,
+        "hold": 0.02,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.24,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Pump",
+        "Tempo"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Gentle Breath",
+      "author": "Machai",
+      "params": {
+        "attack": 0.01,
+        "curve": 0.0,
+        "depth": 6.0,
+        "hold": 0.0,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.3,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Subtle",
+        "Tempo"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Half-Time Pump",
+      "author": "Machai",
+      "params": {
+        "attack": 0.002,
+        "curve": 0.3,
+        "depth": 24.0,
+        "hold": 0.01,
+        "length": 2.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.45,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Pump",
+        "Tempo"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Eighth Flutter",
+      "author": "Machai",
+      "params": {
+        "attack": 0.002,
+        "curve": 0.5,
+        "depth": 12.0,
+        "hold": 0.0,
+        "length": 0.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.08,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Pump",
+        "Tempo"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Trance Gate",
+      "author": "Machai",
+      "params": {
+        "attack": 0.001,
+        "curve": 0.0,
+        "depth": 60.0,
+        "hold": 0.11,
+        "length": 0.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.01,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Gate",
+        "Tempo"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Swell In",
+      "author": "Machai",
+      "params": {
+        "attack": 0.0,
+        "curve": -0.6,
+        "depth": 30.0,
+        "hold": 0.0,
+        "length": 2.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.5,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Pump",
+        "Tempo"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Bar Duck",
+      "author": "Machai",
+      "params": {
+        "attack": 0.002,
+        "curve": 0.2,
+        "depth": 18.0,
+        "hold": 0.05,
+        "length": 3.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.9,
+        "threshold": -24.0,
+        "trigger": 0.0
+      },
+      "tags": [
+        "Duck",
+        "Tempo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "plugin": "phaser",
+  "name": "Rhythmic Phasers by Machai",
+  "author": "Machai",
+  "sounds": [
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Quarter Pulse",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.6,
+        "division": 5.0,
+        "feedback": 0.5,
+        "mix": 1.0,
+        "output": 0.0,
+        "phase": 90.0,
+        "rate": 0.5,
+        "shape": 0.0,
+        "spread": 0.3,
+        "stages": 2.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Eighth Chop",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.5,
+        "division": 8.0,
+        "feedback": 0.6,
+        "mix": 1.0,
+        "output": 0.0,
+        "phase": 90.0,
+        "rate": 0.5,
+        "shape": 4.0,
+        "spread": 0.3,
+        "stages": 3.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced",
+        "Creative"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Bar Riser",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.85,
+        "division": 2.0,
+        "feedback": 0.55,
+        "mix": 1.0,
+        "output": 0.0,
+        "phase": 90.0,
+        "rate": 0.5,
+        "shape": 2.0,
+        "spread": 0.3,
+        "stages": 3.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Two-Bar Sweep",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.8,
+        "division": 1.0,
+        "feedback": 0.45,
+        "mix": 1.0,
+        "output": 0.0,
+        "phase": 90.0,
+        "rate": 0.5,
+        "shape": 0.0,
+        "spread": 0.3,
+        "stages": 2.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced",
+        "Classic"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Sixteenth Flutter",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.3,
+        "division": 11.0,
+        "feedback": 0.4,
+        "mix": 0.8,
+        "output": 0.0,
+        "phase": 90.0,
+        "rate": 0.5,
+        "shape": 1.0,
+        "spread": 0.3,
+        "stages": 2.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced",
+        "Creative"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Triangle Groove",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.65,
+        "division": 3.0,
+        "feedback": 0.5,
+        "mix": 1.0,
+        "output": 0.0,
+        "phase": 180.0,
+        "rate": 0.5,
+        "shape": 1.0,
+        "spread": 0.3,
+        "stages": 2.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced",
+        "Wide"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Random Steps",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.7,
+        "division": 8.0,
+        "feedback": 0.65,
+        "mix": 1.0,
+        "output": 0.0,
+        "phase": 90.0,
+        "rate": 0.5,
+        "shape": 5.0,
+        "spread": 0.3,
+        "stages": 4.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced",
+        "Creative"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "phaser",
+      "name": "Dotted Drift",
+      "author": "Machai",
+      "params": {
+        "center": 800.0,
+        "depth": 0.45,
+        "division": 6.0,
+        "feedback": 0.3,
+        "mix": 0.7,
+        "output": 0.0,
+        "phase": 90.0,
+        "rate": 0.5,
+        "shape": 0.0,
+        "spread": 0.3,
+        "stages": 2.0,
+        "sync": 1.0
+      },
+      "tags": [
+        "Synced",
+        "Subtle"
+      ]
+    }
+  ]
+}

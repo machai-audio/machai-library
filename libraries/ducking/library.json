@@ -1,0 +1,10 @@
+{
+  "name": "Ducking by Machai",
+  "author": "Machai",
+  "description": "Ducking from a kick, a voice or MIDI notes.",
+  "plugins": [
+    "sidechain"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}

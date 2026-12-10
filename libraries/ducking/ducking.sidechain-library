@@ -1,0 +1,186 @@
+{
+  "format": 1,
+  "plugin": "sidechain",
+  "name": "Ducking by Machai",
+  "author": "Machai",
+  "sounds": [
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Kick Duck",
+      "author": "Machai",
+      "params": {
+        "attack": 0.002,
+        "curve": 0.4,
+        "depth": 12.0,
+        "hold": 0.01,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.15,
+        "threshold": -20.0,
+        "trigger": 2.0
+      },
+      "tags": [
+        "Duck",
+        "Audio"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Bass Under Kick",
+      "author": "Machai",
+      "params": {
+        "attack": 0.001,
+        "curve": 0.5,
+        "depth": 24.0,
+        "hold": 0.005,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.09,
+        "threshold": -18.0,
+        "trigger": 2.0
+      },
+      "tags": [
+        "Duck",
+        "Audio"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Vocal Space",
+      "author": "Machai",
+      "params": {
+        "attack": 0.02,
+        "curve": 0.0,
+        "depth": 4.0,
+        "hold": 0.1,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.6,
+        "threshold": -30.0,
+        "trigger": 2.0
+      },
+      "tags": [
+        "Duck",
+        "Audio",
+        "Subtle"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Snare Duck",
+      "author": "Machai",
+      "params": {
+        "attack": 0.002,
+        "curve": 0.4,
+        "depth": 9.0,
+        "hold": 0.02,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.12,
+        "threshold": -16.0,
+        "trigger": 2.0
+      },
+      "tags": [
+        "Duck",
+        "Audio"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Note Pump",
+      "author": "Machai",
+      "params": {
+        "attack": 0.002,
+        "curve": 0.4,
+        "depth": 24.0,
+        "hold": 0.01,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.2,
+        "threshold": -24.0,
+        "trigger": 1.0
+      },
+      "tags": [
+        "Pump",
+        "MIDI"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "MIDI Gate",
+      "author": "Machai",
+      "params": {
+        "attack": 0.001,
+        "curve": 0.0,
+        "depth": 60.0,
+        "hold": 0.1,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.02,
+        "threshold": -24.0,
+        "trigger": 1.0
+      },
+      "tags": [
+        "Gate",
+        "MIDI"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Gentle Glue",
+      "author": "Machai",
+      "params": {
+        "attack": 0.005,
+        "curve": 0.0,
+        "depth": 5.0,
+        "hold": 0.02,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.25,
+        "threshold": -24.0,
+        "trigger": 1.0
+      },
+      "tags": [
+        "Subtle",
+        "MIDI"
+      ]
+    },
+    {
+      "format": 1,
+      "plugin": "sidechain",
+      "name": "Voice Over",
+      "author": "Machai",
+      "params": {
+        "attack": 0.05,
+        "curve": -0.2,
+        "depth": 10.0,
+        "hold": 0.3,
+        "length": 1.0,
+        "mix": 1.0,
+        "output": 0.0,
+        "release": 0.8,
+        "threshold": -36.0,
+        "trigger": 2.0
+      },
+      "tags": [
+        "Duck",
+        "Audio",
+        "Subtle"
+      ]
+    }
+  ]
+}

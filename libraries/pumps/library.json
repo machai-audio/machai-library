@@ -1,0 +1,10 @@
+{
+  "name": "Pumps by Machai",
+  "author": "Machai",
+  "description": "Tempo-locked pumping for house, EDM and trance.",
+  "plugins": [
+    "sidechain"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}

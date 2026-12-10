@@ -1,0 +1,10 @@
+{
+  "name": "Master and Tone by Machai",
+  "author": "Machai",
+  "description": "Gentle master curves and characterful tone shapes.",
+  "plugins": [
+    "eq"
+  ],
+  "minVersion": "0.1.0",
+  "sounds": 8
+}
