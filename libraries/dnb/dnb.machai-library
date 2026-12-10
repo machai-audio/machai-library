@@ -50,7 +50,10 @@
         "osc_wt_pos_2": 0.6666666666666666,
         "poly": 1.0
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Bass"
+      ]
     },
     {
       "format": 1,
@@ -103,7 +106,10 @@
         "osc_wt_pos_2": 0.6666666666666666,
         "poly": 1.0
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Bass"
+      ]
     },
     {
       "format": 1,
@@ -144,7 +150,10 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.9
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Pad"
+      ]
     },
     {
       "format": 1,
@@ -169,7 +178,10 @@
         "osc_wt_pos_1": 0.0,
         "poly": 1.0
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Bass"
+      ]
     },
     {
       "format": 1,
@@ -212,7 +224,10 @@
         "osc_wt_pos_2": 0.6666666666666666,
         "poly": 1.0
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Bass"
+      ]
     },
     {
       "format": 1,
@@ -250,7 +265,10 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.5
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Chord"
+      ]
     },
     {
       "format": 1,
@@ -283,7 +301,11 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.9
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Pluck",
+        "Keys"
+      ]
     },
     {
       "format": 1,
@@ -325,7 +347,10 @@
         "osc_wt_pos_1": 0.6666666666666666,
         "osc_wt_pos_2": 1.0
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Lead"
+      ]
     }
   ]
 }

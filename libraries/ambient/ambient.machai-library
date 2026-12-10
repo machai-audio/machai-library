@@ -47,7 +47,11 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.98
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Pad",
+        "Texture"
+      ]
     },
     {
       "format": 1,
@@ -80,7 +84,10 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.95
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Keys"
+      ]
     },
     {
       "format": 1,
@@ -117,7 +124,10 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.95
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Texture"
+      ]
     },
     {
       "format": 1,
@@ -156,7 +166,10 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.98
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Pad"
+      ]
     },
     {
       "format": 1,
@@ -189,7 +202,11 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.9
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "FX",
+        "Texture"
+      ]
     },
     {
       "format": 1,
@@ -221,7 +238,10 @@
         "rev_on_1": 1.0,
         "rev_size_1": 0.98
       },
-      "fx_order": []
+      "fx_order": [],
+      "tags": [
+        "Pad"
+      ]
     }
   ]
 }
