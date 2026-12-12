@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "R&B by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Silk Keys",
       "author": "Machai",
       "params": {
@@ -43,7 +43,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Velvet Pad",
       "author": "Machai",
       "params": {
@@ -85,7 +85,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Smooth Lead",
       "author": "Machai",
       "params": {
@@ -133,7 +133,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Round Bass",
       "author": "Machai",
       "params": {
@@ -169,7 +169,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Neo Soul EP",
       "author": "Machai",
       "params": {
@@ -212,7 +212,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Glass Pluck",
       "author": "Machai",
       "params": {
@@ -255,7 +255,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Choir Air",
       "author": "Machai",
       "params": {
@@ -290,7 +290,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Slow Jam Strings",
       "author": "Machai",
       "params": {

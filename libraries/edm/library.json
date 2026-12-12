@@ -3,7 +3,7 @@
   "author": "Machai",
   "description": "Big-room leads, supersaws, festival plucks and drops.",
   "plugins": [
-    "machai"
+    "synth"
   ],
   "minVersion": "0.1.0",
   "sounds": 8

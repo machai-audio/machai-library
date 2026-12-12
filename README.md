@@ -7,7 +7,7 @@ Free sound libraries for Machai and the effects: Phaser, Sidechain and EQ by Mac
 
 You need the plugin installed first.
 
-1. Download the library. It's a single file named for its plugin (`.machai-library`,
+1. Download the library. It's a single file named for its plugin (`.synth-library`,
    `.phaser-library`, `.sidechain-library` or `.eq-library`); you don't need to unzip it.
 2. Open the plugin and click the sound name at the top to open the sound browser.
 3. Choose **Install Library…** and pick the file, or drag the file onto the plugin window.
@@ -27,13 +27,13 @@ in lower case with dashes, holding:
   "name": "First Light",
   "author": "Your name",
   "description": "Forty pads and plucks for slow, bright tracks.",
-  "plugins": ["machai"],
+  "plugins": ["synth"],
   "minVersion": "0.1",
   "sounds": 40
 }
 ```
 
-`plugins` lists the plugin the sounds are for (`machai`, `phaser`, `sidechain` or `eq`), and `minVersion` is the oldest plugin
+`plugins` lists the plugin the sounds are for (`synth`, `phaser`, `sidechain` or `eq`), and `minVersion` is the oldest plugin
 version they work with.
 
 A check runs on every pull request. Once it's merged, the library appears on the website.

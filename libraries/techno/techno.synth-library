@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "Techno by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Rumble Bass",
       "author": "Machai",
       "params": {
@@ -50,7 +50,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Hypnotic Sequence",
       "author": "Machai",
       "params": {
@@ -102,7 +102,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Industrial Hit",
       "author": "Machai",
       "params": {
@@ -139,7 +139,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Dark Drone",
       "author": "Machai",
       "params": {
@@ -185,7 +185,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Metal Stab",
       "author": "Machai",
       "params": {
@@ -221,7 +221,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Acid Rave",
       "author": "Machai",
       "params": {
@@ -265,7 +265,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Dub Chord",
       "author": "Machai",
       "params": {
@@ -316,7 +316,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Noise Sweep",
       "author": "Machai",
       "params": {

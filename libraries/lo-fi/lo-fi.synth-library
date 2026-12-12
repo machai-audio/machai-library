@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "Lo-fi by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Tape Keys",
       "author": "Machai",
       "params": {
@@ -53,7 +53,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Wobble Pad",
       "author": "Machai",
       "params": {
@@ -92,7 +92,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Soft Bass",
       "author": "Machai",
       "params": {
@@ -125,7 +125,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Music Box",
       "author": "Machai",
       "params": {
@@ -165,7 +165,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Muted Guitar",
       "author": "Machai",
       "params": {
@@ -202,7 +202,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Rainy Lead",
       "author": "Machai",
       "params": {

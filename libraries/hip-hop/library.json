@@ -3,7 +3,7 @@
   "author": "Machai",
   "description": "808s, dusty keys, trap bells and hard leads.",
   "plugins": [
-    "machai"
+    "synth"
   ],
   "minVersion": "0.1.0",
   "sounds": 8

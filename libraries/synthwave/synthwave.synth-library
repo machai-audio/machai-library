@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "Synthwave by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Retro Brass",
       "author": "Machai",
       "params": {
@@ -50,7 +50,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Night Arp",
       "author": "Machai",
       "params": {
@@ -96,7 +96,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Driving Bass",
       "author": "Machai",
       "params": {
@@ -137,7 +137,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Gated Pad",
       "author": "Machai",
       "params": {
@@ -172,7 +172,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Hero Lead",
       "author": "Machai",
       "params": {
@@ -220,7 +220,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Chorus Keys",
       "author": "Machai",
       "params": {

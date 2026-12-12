@@ -2,7 +2,7 @@
 import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PLUGINS = {'machai', 'phaser', 'sidechain', 'eq'}
+PLUGINS = {'synth', 'phaser', 'sidechain', 'eq'}
 problems, count = [], 0
 for folder in sorted(p for p in (ROOT / 'libraries').iterdir() if p.is_dir()):
     lid, count = folder.name, count + 1

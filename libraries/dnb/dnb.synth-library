@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "DnB by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Classic Reese",
       "author": "Machai",
       "params": {
@@ -57,7 +57,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Neuro Growl",
       "author": "Machai",
       "params": {
@@ -113,7 +113,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Liquid Pad",
       "author": "Machai",
       "params": {
@@ -157,7 +157,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Rolling Sub",
       "author": "Machai",
       "params": {
@@ -185,7 +185,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Jump-Up Wobble",
       "author": "Machai",
       "params": {
@@ -231,7 +231,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Amen Stab",
       "author": "Machai",
       "params": {
@@ -272,7 +272,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Atmos Bell",
       "author": "Machai",
       "params": {
@@ -309,7 +309,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Halftime Lead",
       "author": "Machai",
       "params": {

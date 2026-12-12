@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "EDM by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Supersaw Anthem",
       "author": "Machai",
       "params": {
@@ -53,7 +53,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Festival Pluck",
       "author": "Machai",
       "params": {
@@ -102,7 +102,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Big Room Lead",
       "author": "Machai",
       "params": {
@@ -143,7 +143,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Sidechain Pad",
       "author": "Machai",
       "params": {
@@ -187,7 +187,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Wobble Drop",
       "author": "Machai",
       "params": {
@@ -241,7 +241,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Riser Noise Sweep",
       "author": "Machai",
       "params": {
@@ -277,7 +277,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Chord Stab",
       "author": "Machai",
       "params": {
@@ -322,7 +322,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Sub Bass",
       "author": "Machai",
       "params": {

@@ -3,7 +3,7 @@
   "author": "Machai",
   "description": "Organ basses, 90s piano stabs, deep chords and plucks.",
   "plugins": [
-    "machai"
+    "synth"
   ],
   "minVersion": "0.1.0",
   "sounds": 8

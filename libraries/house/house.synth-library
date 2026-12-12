@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "House by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Organ Bass",
       "author": "Machai",
       "params": {
@@ -41,7 +41,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Piano Stab",
       "author": "Machai",
       "params": {
@@ -76,7 +76,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Deep Chord",
       "author": "Machai",
       "params": {
@@ -124,7 +124,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Filter Disco",
       "author": "Machai",
       "params": {
@@ -159,7 +159,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Vocal Chop",
       "author": "Machai",
       "params": {
@@ -190,7 +190,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Warm Pad",
       "author": "Machai",
       "params": {
@@ -221,7 +221,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Acid Line",
       "author": "Machai",
       "params": {
@@ -274,7 +274,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Marimba Pluck",
       "author": "Machai",
       "params": {

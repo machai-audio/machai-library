@@ -3,7 +3,7 @@
   "author": "Machai",
   "description": "Reese basses, neuro growls, liquid pads and rolling leads.",
   "plugins": [
-    "machai"
+    "synth"
   ],
   "minVersion": "0.1.0",
   "sounds": 8

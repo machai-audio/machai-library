@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "plugin": "machai",
+  "plugin": "synth",
   "name": "Hip Hop by Machai",
   "author": "Machai",
   "sounds": [
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "808 Long",
       "author": "Machai",
       "params": {
@@ -50,7 +50,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "808 Distorted",
       "author": "Machai",
       "params": {
@@ -92,7 +92,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Trap Bell",
       "author": "Machai",
       "params": {
@@ -128,7 +128,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Dusty Keys",
       "author": "Machai",
       "params": {
@@ -173,7 +173,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Dark Pad",
       "author": "Machai",
       "params": {
@@ -213,7 +213,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Hard Lead",
       "author": "Machai",
       "params": {
@@ -254,7 +254,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Flute Loop",
       "author": "Machai",
       "params": {
@@ -296,7 +296,7 @@
     },
     {
       "format": 1,
-      "plugin": "machai",
+      "plugin": "synth",
       "name": "Boom Bap Bass",
       "author": "Machai",
       "params": {

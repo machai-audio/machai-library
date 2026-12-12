@@ -3,7 +3,7 @@
   "author": "Machai",
   "description": "Wobbly keys, tape pads and soft basses.",
   "plugins": [
-    "machai"
+    "synth"
   ],
   "minVersion": "0.1.0",
   "sounds": 6

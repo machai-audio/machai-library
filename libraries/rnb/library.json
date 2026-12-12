@@ -3,7 +3,7 @@
   "author": "Machai",
   "description": "Warm keys, silky pads, smooth leads and round basses.",
   "plugins": [
-    "machai"
+    "synth"
   ],
   "minVersion": "0.1.0",
   "sounds": 8
